@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Game Over</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1>💥 Game Over!</h1>
+    <p id="finalScore"></p>
+    <a href="game.html" class="btn">🎮 Play Again</a>
+    <a href="index.html" class="btn">🏠 Back to Home</a>
+  </div>
+
+  <script>
+    const name = localStorage.getItem("playerName");
+    const score = localStorage.getItem("finalScore");
+    document.getElementById("finalScore").textContent = `${name}, your score was: ${score}`;
+  </script>
+</body>
+</html>
